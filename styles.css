@@ -12,19 +12,19 @@
   --primary-dark: #E05A00;
   --primary-light: #FF8C33;
   --accent: #FFB347;
-  --bg-dark: #0A0A0F;
-  --bg-card: #111118;
-  --bg-card2: #16161F;
-  --bg-section: #0D0D14;
-  --text-white: #FFFFFF;
-  --text-light: #E8E8F0;
-  --text-muted: #9090A8;
-  --text-dim: #60607A;
-  --border: rgba(255,255,255,0.07);
+  --bg-dark: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-card2: #F3F5F8;
+  --bg-section: #F8FAFC;
+  --text-white: #18212F;
+  --text-light: #3F4A5A;
+  --text-muted: #596577;
+  --text-dim: #697586;
+  --border: rgba(24,33,47,0.12);
   --border-accent: rgba(255,107,0,0.3);
   --glow: rgba(255,107,0,0.15);
-  --shadow: 0 4px 24px rgba(0,0,0,0.5);
-  --shadow-card: 0 8px 40px rgba(0,0,0,0.4);
+  --shadow: 0 4px 24px rgba(24,33,47,0.08);
+  --shadow-card: 0 8px 32px rgba(24,33,47,0.1);
   --radius: 12px;
   --radius-lg: 20px;
   --transition: 0.25s cubic-bezier(0.4,0,0.2,1);
@@ -121,7 +121,7 @@ ul { list-style: none; }
 /* ============ NAVBAR ============ */
 .navbar {
   position: sticky; top: 0; z-index: 1000;
-  background: rgba(10,10,15,0.92);
+  background: rgba(255,255,255,0.94);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border);
   transition: all var(--transition);
@@ -156,7 +156,7 @@ ul { list-style: none; }
   transition: all var(--transition);
 }
 .nav-links a:hover, .nav-links a.active {
-  color: var(--text-white); background: rgba(255,255,255,0.06);
+  color: var(--text-white); background: rgba(24,33,47,0.05);
 }
 .nav-links a.active { color: var(--primary); }
 .nav-cta { margin-left: 16px; }
@@ -180,7 +180,7 @@ ul { list-style: none; }
   font-weight: 500; color: var(--text-muted);
   transition: all var(--transition);
 }
-.mobile-menu a:hover { color: var(--text-white); background: rgba(255,255,255,0.06); }
+.mobile-menu a:hover { color: var(--text-white); background: rgba(24,33,47,0.05); }
 .mobile-menu.open { display: flex; }
 
 /* ============ HERO ============ */
@@ -450,7 +450,7 @@ ul { list-style: none; }
 .faq-q:hover { color: var(--primary); }
 .faq-q .arrow {
   width: 28px; height: 28px; border-radius: 6px;
-  background: rgba(255,255,255,0.05);
+  background: rgba(24,33,47,0.06);
   display: flex; align-items: center; justify-content: center;
   font-size: 1rem; color: var(--text-muted); flex-shrink: 0;
   transition: all var(--transition);
@@ -478,7 +478,7 @@ ul { list-style: none; }
 
 /* ============ FOOTER ============ */
 footer {
-  background: #070710; border-top: 1px solid var(--border);
+  background: #F3F5F8; border-top: 1px solid var(--border);
   padding: 64px 0 0;
 }
 .footer-grid {

@@ -197,7 +197,7 @@ ul { list-style: none; }
   background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.02'%3E%3Ccircle cx='30' cy='30' r='1'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
   pointer-events: none;
 }
-.hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.hero-grid { display: grid; grid-template-columns: 1fr; gap: 60px; align-items: center; }
 .hero-tag {
   display: inline-flex; align-items: center; gap: 8px;
   background: rgba(255,107,0,0.1); border: 1px solid var(--border-accent);
@@ -225,35 +225,6 @@ ul { list-style: none; }
   font-size: 1.8rem; font-weight: 800; color: var(--primary);
 }
 .stat-label { font-size: 0.8rem; color: var(--text-dim); margin-top: 2px; }
-
-.hero-visual {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
-}
-.hero-card {
-  background: var(--bg-card); border: 1px solid var(--border);
-  border-radius: var(--radius); padding: 22px; text-align: center;
-  transition: all var(--transition);
-  position: relative; overflow: hidden;
-}
-.hero-card::before {
-  content: ''; position: absolute; inset: 0;
-  background: linear-gradient(135deg, rgba(255,107,0,0.04) 0%, transparent 70%);
-  opacity: 0; transition: all var(--transition);
-}
-.hero-card:hover { border-color: var(--border-accent); transform: translateY(-4px); }
-.hero-card:hover::before { opacity: 1; }
-.hero-card-icon { font-size: 2.4rem; margin-bottom: 10px; }
-.hero-card-name { font-size: 0.8rem; font-weight: 600; color: var(--text-muted); }
-.hero-card.featured {
-  grid-column: 1 / -1; display: flex; align-items: center; gap: 20px; text-align: left;
-  background: linear-gradient(135deg, var(--bg-card2), var(--bg-card));
-  border-color: var(--border-accent);
-}
-.hero-card.featured .hero-card-icon { font-size: 3rem; flex-shrink: 0; }
-.hero-card.featured .hero-card-name {
-  font-size: 1rem; color: var(--text-white); font-weight: 700;
-}
-.hero-card-desc { font-size: 0.78rem; color: var(--text-dim); margin-top: 4px; }
 
 /* ============ CITY PILLS ============ */
 .city-section { padding: 40px 0; border-bottom: 1px solid var(--border); }
@@ -604,7 +575,6 @@ footer {
 @media (max-width: 1024px) {
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .hero-grid { grid-template-columns: 1fr; gap: 48px; }
-  .hero-visual { display: none; }
   .contact-grid { grid-template-columns: 1fr; }
 }
 

@@ -7,7 +7,7 @@
   <meta name="description" content="OMMS Audio Visuals - Your trusted partner for AV equipment rental in Bangalore, Chennai, Mumbai, and Delhi. We deliver, set up, and collect projectors, sound systems, LED screens, and more for your events." />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="home-page">
 
 <!-- NAVBAR -->
 <nav class="navbar">
@@ -54,7 +54,7 @@
           Your Event's AV Needs —<em>handled</em><br><em>by experts</em>
         </h1>
         <p class="hero-subtitle">
-          From corporate conferences to wedding celebrations, OMMS Audio Visuals provides top-quality AV equipment with full service delivery, professional setup, and hassle-free collection across Bangalore, Chennai, Mumbai, and Delhi.
+          From corporate conferences to wedding celebrations, Omms Audio Visuals provides top-quality AV equipment with full service delivery, professional setup, and hassle-free collection across Bangalore, Chennai, Mumbai, and Delhi.
         </p>
         <div class="hero-actions">
           <a href="https://wa.me/917008286477?text=Hi%2C%20I%20need%20AV%20equipment%20for%20my%20event." target="_blank" class="btn btn-wa btn-lg pulse">
@@ -643,6 +643,28 @@
   </div>
 </footer>
 
+<!-- Quick contact popup -->
+<dialog class="contact-popup" id="contact-popup" aria-labelledby="contact-popup-title">
+  <button class="contact-popup-close" type="button" aria-label="Close contact popup" onclick="document.getElementById('contact-popup').close()">×</button>
+  <div class="contact-popup-icon" aria-hidden="true">✨</div>
+  <p class="contact-popup-eyebrow">OMMS Audio Visuals</p>
+  <h2 id="contact-popup-title">Planning an event?</h2>
+  <p class="contact-popup-copy">Tell us what you need. Our team is ready to help with equipment, availability, and a quick quote.</p>
+  <div class="contact-popup-actions">
+    <a href="https://wa.me/917008286477?text=Hi%2C%20I%20need%20AV%20equipment%20for%20my%20event." target="_blank" rel="noopener noreferrer" class="btn btn-wa">📲 Chat on WhatsApp</a>
+    <a href="tel:7008286477" class="btn btn-call">📞 Call +91 70082 86477</a>
+  </div>
+</dialog>
+
+<div class="floating-contacts" role="group" aria-label="Quick contact">
+  <a class="floating-contact floating-contact-whatsapp" href="https://wa.me/917008286477?text=Hi%2C%20I%20need%20AV%20equipment%20for%20my%20event." target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+    <span aria-hidden="true">📲</span><span class="floating-contact-label">WhatsApp</span>
+  </a>
+  <a class="floating-contact floating-contact-call" href="tel:7008286477" aria-label="Call +91 70082 86477">
+    <span aria-hidden="true">📞</span><span class="floating-contact-label">Call us</span>
+  </a>
+</div>
+
 <script>
   function toggleMenu() {
     document.getElementById('mobile-menu').classList.toggle('open');
@@ -653,6 +675,9 @@
     document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
     if (!isOpen) item.classList.add('open');
   }
+  window.addEventListener('load', () => {
+    window.setTimeout(() => document.getElementById('contact-popup').showModal(), 700);
+  });
 </script>
 </body>
 </html>
